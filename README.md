@@ -100,7 +100,7 @@
   </style>
 
   <!-- Google Analytics: replace G-RG9SDSL496 with your GA4 Measurement ID. -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G-RG9SDSL496"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RG9SDSL496"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
