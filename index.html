@@ -81,7 +81,6 @@
     }
     .detail h3 { margin:0 0 10px; }
     .detail p { margin:6px 0; color:#475467; font-size:14px; line-height:1.5; }
-    .value { display:inline-block; padding:4px 8px; border-radius:6px; background:#f2f4f7; color:#344054; font-family:monospace; word-break:break-all; }
     .warn { margin-top:14px; padding:12px 14px; border-radius:10px; background:#fff7e6; color:#7a4b00; font-size:13px; line-height:1.5; }
     .btn-link {
       display:inline-block; margin-top:8px; padding:10px 16px; border-radius:10px;
@@ -94,6 +93,14 @@
     }
     .copy:hover { background:#1c2a44; }
     .copy.done { background:#09b95b; }
+
+    /* Bank transfer */
+    .bank-list { display:grid; grid-template-columns:1fr; gap:12px; margin-top:12px; }
+    .bank-block { border:1px solid #e4e7ec; border-radius:12px; background:#fafbfc; padding:4px 16px 8px; }
+    .bank-block h4 { margin:12px 0 6px; font-size:16px; }
+    .row { display:grid; grid-template-columns:170px 1fr; gap:8px; padding:9px 0; border-top:1px solid #eef0f3; font-size:14px; align-items:start; }
+    .row .k { color:var(--muted); }
+    .row .v { font-family:monospace; color:#344054; word-break:break-word; }
 
     /* Crypto coins */
     .coins { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:12px; }
@@ -138,6 +145,7 @@
       .card { padding:13px; min-height:132px; }
       .card h2 { font-size:15px; }
       .card p, .card a { font-size:12px; }
+      .row { grid-template-columns:1fr; gap:2px; }
     }
     @media (max-width:360px) { .payments { grid-template-columns:1fr; } }
   </style>
@@ -205,13 +213,12 @@
       <article class="detail" id="wise-details">
         <h3>Wise</h3>
         <p>Send money with Wise using the link below.</p>
-        <!-- Replace the href with your real Wise link, e.g. https://wise.com/pay/me/yourname -->
         <a class="btn-link" href="https://wise.com/pay/me/mohsink21" target="_blank" rel="noopener">Pay with Wise</a>
       </article>
 
       <!-- 2. PATREON is the card above (opens Patreon directly) -->
 
-     <!-- 3. BANK -->
+      <!-- 3. BANK -->
       <article class="detail" id="bank-details">
         <h3>Bank transfer</h3>
 
@@ -251,7 +258,7 @@
           <!-- BTC -->
           <div class="coin btc">
             <div class="coin-head">
-              <div class="coin-badge" aria-hidden="true">₿</div>
+              <div class="coin-badge" aria-hidden="true">B</div>
               <div>
                 <p class="coin-name">Bitcoin</p>
                 <p class="coin-sub">BTC</p>
@@ -275,7 +282,7 @@
           <!-- USDT -->
           <div class="coin usdt">
             <div class="coin-head">
-              <div class="coin-badge" aria-hidden="true">₮</div>
+              <div class="coin-badge" aria-hidden="true">T</div>
               <div>
                 <p class="coin-name">Tether</p>
                 <p class="coin-sub">USDT</p>
@@ -300,7 +307,7 @@
           <!-- ETH -->
           <div class="coin eth">
             <div class="coin-head">
-              <div class="coin-badge" aria-hidden="true">Ξ</div>
+              <div class="coin-badge" aria-hidden="true">E</div>
               <div>
                 <p class="coin-name">Ethereum</p>
                 <p class="coin-sub">ETH</p>
@@ -326,15 +333,6 @@
         <p class="warn"><strong>Important:</strong> Sending on the wrong network or to a wrong address can mean permanent loss of funds. Check the network and the first and last characters of the address before sending.</p>
       </article>
     </section>
-
-    /* Bank transfer */
-    .bank-list { display:grid; grid-template-columns:1fr; gap:12px; margin-top:12px; }
-    .bank-block { border:1px solid #e4e7ec; border-radius:12px; background:#fafbfc; padding:4px 16px 8px; }
-    .bank-block h4 { margin:12px 0 6px; font-size:16px; }
-    .row { display:grid; grid-template-columns:170px 1fr; gap:8px; padding:9px 0; border-top:1px solid #eef0f3; font-size:14px; align-items:start; }
-    .row .k { color:var(--muted); }
-    .row .v { font-family:monospace; color:#344054; word-break:break-word; }
-    @media (max-width:600px) { .row { grid-template-columns:1fr; gap:2px; } }
 
     <footer>Made with care by BayHatter</footer>
   </main>
