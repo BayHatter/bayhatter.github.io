@@ -211,28 +211,34 @@
 
       <!-- 2. PATREON is the card above (opens Patreon directly) -->
 
-      <!-- 3. BANK -->
+     <!-- 3. BANK -->
       <article class="detail" id="bank-details">
         <h3>Bank transfer</h3>
-        <!-- Replace the values below with your real details -->
-        <p>Currency: <span class="value">Only USD</span></p>
-        <p>Bank name: <span class="value">Community Federal Savings Bank</span></p>
-        <p>Account holder: <span class="value">Mohsin Khan</span></p>
-        <p>Account number: <span class="value">8311928895</span></p>
-        <p>Routing number: <span class="value">026073150</span></p>
-        <p>SWIFT / BIC: <span class="value">CMFGUS33</span></p>
-      </article>
 
-       <!-- 3. BANK -->
-      <article class="detail" id="bank-details">
-        <h3>Bank transfer</h3>
-        <!-- Replace the values below with your real details -->
-        <p>Currency: <span class="value">Only USD</span></p>
-        <p>Bank name: <span class="value">Community Federal Savings Bank</span></p>
-        <p>Account holder: <span class="value">Mohsin Khan</span></p>
-        <p>Account number: <span class="value">8311928895</span></p>
-        <p>Routing number: <span class="value">026073150</span></p>
-        <p>SWIFT / BIC: <span class="value">CMFGUS33</span></p>
+        <div class="bank-list">
+
+          <div class="bank-block">
+            <h4>USD only</h4>
+            <div class="row"><span class="k">Currency</span><span class="v">USD only</span></div>
+            <div class="row"><span class="k">Bank name</span><span class="v">Community Federal Savings Bank</span></div>
+            <div class="row"><span class="k">Account holder</span><span class="v">Mohsin Khan</span></div>
+            <div class="row"><span class="k">Account number</span><span class="v">8311928895</span></div>
+            <div class="row"><span class="k">Routing number</span><span class="v">026073150</span></div>
+            <div class="row"><span class="k">SWIFT / BIC</span><span class="v">CMFGUS33</span></div>
+            <div class="row"><span class="k">Bank address</span><span class="v">89-16 Jamaica Ave, Woodhaven, NY, 11421, United States</span></div>
+          </div>
+
+          <div class="bank-block">
+            <h4>EURO only</h4>
+            <div class="row"><span class="k">Currency</span><span class="v">EURO only</span></div>
+            <div class="row"><span class="k">Bank name</span><span class="v">Community Federal Savings Bank</span></div>
+            <div class="row"><span class="k">Account holder</span><span class="v">Mohsin Khan</span></div>
+            <div class="row"><span class="k">Account number</span><span class="v">8311928895</span></div>
+            <div class="row"><span class="k">Routing number</span><span class="v">026073150</span></div>
+            <div class="row"><span class="k">SWIFT / BIC</span><span class="v">CMFGUS33</span></div>
+          </div>
+
+        </div>
       </article>
 
       <!-- 4. CRYPTO -->
@@ -320,6 +326,15 @@
         <p class="warn"><strong>Important:</strong> Sending on the wrong network or to a wrong address can mean permanent loss of funds. Check the network and the first and last characters of the address before sending.</p>
       </article>
     </section>
+
+    /* Bank transfer */
+    .bank-list { display:grid; grid-template-columns:1fr; gap:12px; margin-top:12px; }
+    .bank-block { border:1px solid #e4e7ec; border-radius:12px; background:#fafbfc; padding:4px 16px 8px; }
+    .bank-block h4 { margin:12px 0 6px; font-size:16px; }
+    .row { display:grid; grid-template-columns:170px 1fr; gap:8px; padding:9px 0; border-top:1px solid #eef0f3; font-size:14px; align-items:start; }
+    .row .k { color:var(--muted); }
+    .row .v { font-family:monospace; color:#344054; word-break:break-word; }
+    @media (max-width:600px) { .row { grid-template-columns:1fr; gap:2px; } }
 
     <footer>Made with care by BayHatter</footer>
   </main>
