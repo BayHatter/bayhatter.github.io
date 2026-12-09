@@ -100,13 +100,12 @@
   </style>
 
   <!-- Google Analytics: replace G-RG9SDSL496 with your GA4 Measurement ID. -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RG9SDSL496"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-RG9SDSL496');
-  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KCP86RW7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 </head>
 <body>
   <main class="wrap">
