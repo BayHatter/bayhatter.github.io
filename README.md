@@ -99,13 +99,13 @@
     @media (max-width:360px) { .payments { grid-template-columns:1fr; } }
   </style>
 
-  <!-- Google Analytics: replace G-XXXXXXXXXX with your GA4 Measurement ID. -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <!-- Google Analytics: replace G-RG9SDSL496 with your GA4 Measurement ID. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G-RG9SDSL496"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
+    gtag('config', 'G-RG9SDSL496');
   </script>
 </head>
 <body>
