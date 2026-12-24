@@ -19,7 +19,6 @@
       --blue: #e8f2ff;
       --pink: #fff0f4;
       --green: #eaf7ef;
-      --radius: 16px;
     }
 
     * { box-sizing: border-box; }
@@ -33,7 +32,10 @@
       font-family: Arial, Helvetica, sans-serif;
     }
 
-    .wrap { width: min(100%, 980px); margin: 0 auto; }
+    .wrap {
+      width: min(100%, 980px);
+      margin: 0 auto;
+    }
 
     .hero {
       background: var(--navy);
@@ -120,12 +122,120 @@
       text-decoration: none;
       font-weight: 800;
       transition: background .2s, transform .2s;
+      text-align: center;
     }
 
     .main-cta:hover {
       background: var(--gold-hover);
       transform: translateY(-1px);
     }
+
+    /* Development statistics */
+
+    .work-stats {
+      margin-top: 16px;
+      padding: 22px;
+      border: 1px solid #e4e7ec;
+      border-radius: 14px;
+      background: #f8fafc;
+    }
+
+    .work-stats h2 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      text-align: center;
+    }
+
+    .stats-intro {
+      text-align: center;
+      color: #667085;
+      font-size: 14px;
+      line-height: 1.6;
+      margin: 0 auto 18px;
+      max-width: 750px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 12px;
+    }
+
+    .stat-box {
+      background: white;
+      border: 1px solid #e4e7ec;
+      border-radius: 12px;
+      padding: 20px 10px;
+      text-align: center;
+    }
+
+    .stat-number {
+      display: block;
+      font-size: 29px;
+      font-weight: 800;
+      color: #172033;
+      margin-bottom: 7px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: #667085;
+      line-height: 1.5;
+    }
+
+    .work-time {
+      margin-top: 16px;
+      padding: 17px;
+      background: white;
+      border: 1px solid #e4e7ec;
+      border-radius: 10px;
+      line-height: 1.6;
+    }
+
+    .work-time h3 {
+      margin: 0 0 12px;
+      font-size: 17px;
+    }
+
+    .time-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid #eef0f3;
+      font-size: 13px;
+      color: #475467;
+    }
+
+    .time-row:last-of-type {
+      border-bottom: none;
+    }
+
+    .time-row strong {
+      color: #172033;
+      white-space: nowrap;
+    }
+
+    .total-time {
+      margin-top: 12px;
+      padding: 13px;
+      background: #fff7e6;
+      border-radius: 8px;
+      text-align: center;
+      color: #7a4b00;
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .work-message {
+      margin: 16px 0 0;
+      text-align: center;
+      font-size: 13px;
+      color: #475467;
+      line-height: 1.7;
+    }
+
+    /* Payment cards */
 
     .payments {
       display: grid;
@@ -200,111 +310,6 @@
       margin: 0;
       color: #667085;
       font-size: 14px;
-    }
-
-    /* Browser Extension Development Statistics */
-
-    .work-stats {
-      margin-top: 16px;
-      padding: 22px;
-      border: 1px solid #e4e7ec;
-      border-radius: 14px;
-      background: #f8fafc;
-    }
-
-    .work-stats h2 {
-      margin: 0 0 8px;
-      font-size: 21px;
-      text-align: center;
-    }
-
-    .stats-intro {
-      text-align: center;
-      color: #667085;
-      font-size: 14px;
-      line-height: 1.6;
-      margin: 0 auto 18px;
-      max-width: 750px;
-    }
-
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 12px;
-    }
-
-    .stat-box {
-      background: white;
-      border: 1px solid #e4e7ec;
-      border-radius: 12px;
-      padding: 20px 10px;
-      text-align: center;
-    }
-
-    .stat-number {
-      display: block;
-      font-size: 29px;
-      font-weight: 800;
-      color: #172033;
-      margin-bottom: 7px;
-    }
-
-    .stat-label {
-      font-size: 12px;
-      color: #667085;
-      line-height: 1.5;
-    }
-
-    .work-time {
-      margin-top: 16px;
-      padding: 17px;
-      background: white;
-      border: 1px solid #e4e7ec;
-      border-radius: 10px;
-      line-height: 1.6;
-    }
-
-    .work-time h3 {
-      margin: 0 0 12px;
-      font-size: 17px;
-    }
-
-    .time-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 9px 0;
-      border-bottom: 1px solid #eef0f3;
-      font-size: 13px;
-      color: #475467;
-    }
-
-    .time-row:last-of-type {
-      border-bottom: none;
-    }
-
-    .time-row strong {
-      color: #172033;
-      white-space: nowrap;
-    }
-
-    .total-time {
-      margin-top: 12px;
-      padding: 12px;
-      background: #fff7e6;
-      border-radius: 8px;
-      text-align: center;
-      color: #7a4b00;
-      font-weight: 800;
-      font-size: 14px;
-    }
-
-    .work-message {
-      margin: 16px 0 0;
-      text-align: center;
-      font-size: 13px;
-      color: #475467;
-      line-height: 1.7;
     }
 
     .details {
@@ -583,6 +588,7 @@
 
   <!-- HERO -->
   <section class="hero">
+
     <div class="brand">
       <div class="brand-mark" aria-hidden="true">☕</div>
       <div class="brand-name">BAYHATTER</div>
@@ -606,6 +612,85 @@
     <a class="main-cta" href="#payment-options">
       ☕&nbsp; Support My Work. Please Donate Even $1 Is A Big Support For Me
     </a>
+
+  </section>
+
+  <!-- DEVELOPMENT STATISTICS: MOVED BELOW MAIN SUPPORT BUTTON -->
+  <section class="work-stats">
+
+    <h2>100+ Browser Extensions Built</h2>
+
+    <p class="stats-intro">
+      I have independently developed and published more than
+      100 browser extensions to help users improve productivity,
+      simplify everyday tasks, and get more from their browsers.
+    </p>
+
+    <div class="stats-grid">
+
+      <div class="stat-box">
+        <span class="stat-number">100+</span>
+        <span class="stat-label">Browser Extensions Developed</span>
+      </div>
+
+      <div class="stat-box">
+        <span class="stat-number">30–90</span>
+        <span class="stat-label">Estimated Development Hours Per Extension</span>
+      </div>
+
+      <div class="stat-box">
+        <span class="stat-number">3</span>
+        <span class="stat-label">Browser Platforms: Chrome, Firefox & Edge</span>
+      </div>
+
+    </div>
+
+    <div class="work-time">
+
+      <h3>How Much Work Goes Into One Extension?</h3>
+
+      <div class="time-row">
+        <span>Research and planning</span>
+        <strong>4–8 hours</strong>
+      </div>
+
+      <div class="time-row">
+        <span>Development and feature implementation</span>
+        <strong>15–45 hours</strong>
+      </div>
+
+      <div class="time-row">
+        <span>Testing, debugging and improvements</span>
+        <strong>8–25 hours</strong>
+      </div>
+
+      <div class="time-row">
+        <span>Packaging and publishing</span>
+        <strong>3–12 hours</strong>
+      </div>
+
+      <div class="total-time">
+        Estimated Total: 30–90 Hours Per Extension
+      </div>
+
+    </div>
+
+    <p class="work-message">
+      Development time varies depending on the complexity,
+      features and requirements of each extension.
+
+      Beyond building new extensions, I also spend time maintaining
+      existing projects, fixing bugs, improving features and
+      supporting users.
+
+      <br><br>
+
+      <strong>
+        Your donation helps me continue this work and keep developing
+        useful free browser extensions for everyone.
+      </strong>
+    </p>
+
   </section>
 
   <!-- PAYMENT OPTIONS -->
@@ -651,84 +736,6 @@
       Thank you for supporting independent development.
       Your contribution helps keep useful extensions accessible to everyone.
     </p>
-  </section>
-
-  <!-- NEW: DEVELOPMENT STATISTICS -->
-  <section class="work-stats">
-
-    <h2>100+ Browser Extensions Built</h2>
-
-    <p class="stats-intro">
-      I have independently developed and published more than
-      100 browser extensions to help users improve productivity,
-      simplify everyday tasks, and get more from their browsers.
-    </p>
-
-    <div class="stats-grid">
-
-      <div class="stat-box">
-        <span class="stat-number">100+</span>
-        <span class="stat-label">Browser Extensions Developed</span>
-      </div>
-
-      <div class="stat-box">
-        <span class="stat-number">30–90</span>
-        <span class="stat-label">Estimated Development Hours Per Extension</span>
-      </div>
-
-      <div class="stat-box">
-        <span class="stat-number">3</span>
-        <span class="stat-label">Browser Platforms: Chrome, Firefox & Edge</span>
-      </div>
-
-    </div>
-
-    <div class="work-time">
-
-      <h3>How Much Work Goes Into One Extension?</h3>
-
-      <div class="time-row">
-        <span>Research and planning</span>
-        <strong>2–3 hours</strong>
-      </div>
-
-      <div class="time-row">
-        <span>Development and feature implementation</span>
-        <strong>6–10 hours</strong>
-      </div>
-
-      <div class="time-row">
-        <span>Testing, debugging and improvements</span>
-        <strong>3–5 hours</strong>
-      </div>
-
-      <div class="time-row">
-        <span>Packaging and publishing</span>
-        <strong>1–2 hours</strong>
-      </div>
-
-      <div class="total-time">
-        Estimated Total: 12–20 Hours Per Extension
-      </div>
-
-    </div>
-
-    <p class="work-message">
-      These are estimated development hours and can vary depending
-      on the complexity and features of each extension.
-
-      Beyond building new extensions, I also spend time maintaining
-      existing projects, fixing bugs, improving features and
-      supporting users.
-
-      <br><br>
-
-      <strong>
-        Your donation helps me continue this work and keep developing
-        useful free browser extensions for everyone.
-      </strong>
-    </p>
-
   </section>
 
   <!-- PAYMENT DETAILS -->
