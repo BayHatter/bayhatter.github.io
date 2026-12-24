@@ -571,6 +571,30 @@
     @media (max-width: 360px) {
       .payments { grid-template-columns: 1fr; }
     }
+
+
+    .qr-code {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.qr-code img {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    background: #ffffff;
+    padding: 8px;
+}
+
+.qr-code p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666;
+}
+    
   </style>
 
   <!-- Google Analytics -->
@@ -744,8 +768,17 @@
     <!-- WISE -->
     <article class="detail" id="wise-details">
       <h3>Wise</h3>
-      <p>Send money with Wise using the link below.</p>
+      <p>Send money with Wise using the link below or scan the QR code using the Wise app.</p>
 
+      <div class="qr-code">
+    <img
+        src="https://raw.githubusercontent.com/BayHatter/bayhatter.github.io/main/wise.png"
+        alt="BayHatter Wise payment QR code"
+        loading="lazy"
+    >
+    <p>Scan with the Wise app to send money.</p>
+</div>
+      
       <a class="btn-link"
          href="https://wise.com/pay/me/mohsink21"
          target="_blank" rel="noopener">
